@@ -1,5 +1,4 @@
-print("Hello from vs code & github")
-print("chào bạn tôi là nguyen")
+
 def tinhtong(a):
     t=0
     i=0
